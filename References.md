@@ -1,2 +1,1 @@
-References
-* 
+**Authors:** Josiah Lenowitz, Icia Benner, Caleb Tucker
