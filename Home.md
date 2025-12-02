@@ -11,7 +11,5 @@ provides prepared translations and allows users to add custom entries for quick 
 # Table of Contents
 1. [Homepage](https://github.com/IciaFB/f25-Green/wiki)
 2. [Glossary & Definitions](https://github.com/IciaFB/f25-Green/wiki/Glossary-&-Definitions)
-3. [Interface](https://github.com/IciaFB/f25-Green/wiki/Interface)
-4. [Process](https://github.com/IciaFB/f25-Green/wiki/Process)
-5. [Task](https://github.com/IciaFB/f25-Green/wiki/Task)
-6. [References](https://github.com/IciaFB/f25-Green/wiki/References)
+3. [Getting Started](https://github.com/IciaFB/f25-Green/wiki/Getting-Started)
+4. [References](https://github.com/IciaFB/f25-Green/wiki/References)
