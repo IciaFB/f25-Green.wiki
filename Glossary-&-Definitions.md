@@ -1,1 +1,1 @@
-**Authors:** Icia Benner, Caleb Tucker
+**Authors:** Icia Benner
