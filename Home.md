@@ -8,7 +8,7 @@ translation in a single direction—from speaker to audience. A built-in phraseb
 provides prepared translations and allows users to add custom entries for quick reference.
 
 
-# Table of Contents:
+# Table of Contents
 1. [Homepage](https://github.com/IciaFB/f25-Green/wiki)
 2. [Glossary & Definitions](https://github.com/IciaFB/f25-Green/wiki/Glossary-&-Definitions)
 3. [Interface](https://github.com/IciaFB/f25-Green/wiki/Interface)
