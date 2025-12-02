@@ -1,1 +1,1 @@
-**Authors:** Josiah Lenowitz, Icia Benner, Caleb Tucker
+**Authors:** Caleb Tucker
