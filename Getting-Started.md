@@ -1,9 +1,12 @@
 **Authors:** Icia Benner, Caleb Tucker, Josiah Lenowitz
 
-# User Interface
+# Navigating the User Interface
 
 
-# Process
+# How to Download Language Packs
 
 
-# Task
+# How to Choose a Mode
+
+
+# 
