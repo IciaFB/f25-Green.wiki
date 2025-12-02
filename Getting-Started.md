@@ -1,6 +1,6 @@
 **Authors:** Icia Benner, Caleb Tucker, Josiah Lenowitz
 
-# Interface
+# User Interface
 
 
 # Process
