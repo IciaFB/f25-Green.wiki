@@ -1,6 +1,6 @@
 **Authors:** Icia Benner
 
-# Glossary & Definitions
+
 ASR – Automatic Speech Recognition
 MT – Machine Translation
 TTS – Text-to-Speech
