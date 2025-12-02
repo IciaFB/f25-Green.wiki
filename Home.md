@@ -8,9 +8,9 @@ provides prepared translations and allows users to add custom entries for quick 
 
 
 # Table of Contents:
-1. Home Page
-2. References
-3. Glossary and Definitions
-4. Process
-5. Interface
-6. Task
+1. [Homepage](https://github.com/IciaFB/f25-Green/wiki)
+2. [Glossary & Definitions](https://github.com/IciaFB/f25-Green/wiki/Glossary-&-Definitions)
+3. [Interface](https://github.com/IciaFB/f25-Green/wiki/Interface)
+4. [Process](https://github.com/IciaFB/f25-Green/wiki/Process)
+5. [Task](https://github.com/IciaFB/f25-Green/wiki/Task)
+6. [References](https://github.com/IciaFB/f25-Green/wiki/References)
