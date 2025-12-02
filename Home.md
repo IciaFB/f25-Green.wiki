@@ -1,5 +1,6 @@
 **Authors:** Icia Benner
 
+# EarSync
 **EarSync** is a stand-alone mobile application for iOS. It captures speech through the
 device microphone, performs on-device ASR and MT, and outputs translated captions and/or
 speech through the screen or speaker. Unlike earlier two-way designs, EarSync delivers
