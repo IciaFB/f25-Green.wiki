@@ -1,7 +1,9 @@
-**Authors:** Icia Benner
+**Authors:** Icia Benner, Caleb Tucker
 
 
 ASR – Automatic Speech Recognition
+
+IOS - Iphone Operating System
 
 MT – Machine Translation
 
