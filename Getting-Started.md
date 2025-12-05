@@ -1,5 +1,5 @@
 **Authors:** Caleb Tucker
-# Access The Demo
+# Accessing The Demo
 In order to experience everything the **EarSync** prototype has to offer, you MUST be using an iOS device. 
 From there, navigate to the built-in App Store to install **TestFlight**, an application specifically designed
 to act as a bridge between creator prototypes and play-testers. Once installed, open your personal **EarSync**
