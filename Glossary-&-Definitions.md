@@ -1,5 +1,4 @@
-**Authors:** Icia Benner, Caleb Tucker
-
+**Authors:** Icia Benner
 
 ASR – Automatic Speech Recognition
 
