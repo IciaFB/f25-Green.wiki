@@ -51,10 +51,3 @@ of the text to be translated and select the scan button.
 **Travel Calendar** is used to pre-emptively mark travel locations, which will allow the app to 
 suggest language packs for download, phrases to learn based on activities, and remind you of your
 upcoming trips.
-
-
-# How to Download Language Packs
-
-
-
-# 
