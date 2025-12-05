@@ -56,7 +56,5 @@ upcoming trips.
 # How to Download Language Packs
 
 
-# How to Choose a Mode
-
 
 # 
