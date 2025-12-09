@@ -64,3 +64,5 @@ upcoming trips.
 **Pronunciation training** Not yet implemented.
 
 **Chat history** This will show past translation sessions from both discrete translations and long from "live translations"
+
+**Enable smart Downloads** Interface not yet implemented.
